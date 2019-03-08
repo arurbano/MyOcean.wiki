@@ -1,1 +1,1 @@
-[Enlace al manual](https://github.com/arurbano/MyOcean/blob/master/MYOCEAN.pdf)
+[Enlace al manual de uso](https://github.com/arurbano/MyOcean/blob/master/MYOCEAN.pdf)
