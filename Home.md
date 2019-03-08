@@ -6,3 +6,5 @@
 
 [Enlace al manual](https://github.com/arurbano/MyOcean/blob/master/MYOCEAN.pdf)
 
+[Pruebas MyOcean](https://github.com/arurbano/MyOcean/blob/master/Pruebas%20MyOcean.pdf)
+
