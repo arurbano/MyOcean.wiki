@@ -4,3 +4,5 @@
 
 [Enlace al CompoDocs](https://arurbano.github.io/MyOcean/index.html)
 
+[Enlace al manual](https://github.com/arurbano/MyOcean/blob/master/MYOCEAN.pdf)
+
